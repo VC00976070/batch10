@@ -2,4 +2,4 @@
 
 this repo is for zoom installation guide.
 
-this is a sample repository.
+this is a sample repositorys.
