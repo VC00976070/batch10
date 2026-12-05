@@ -1,2 +1,5 @@
 # batch10
-this repo is for zoom installtion guide
+
+this repo is for zoom installation guide.
+
+this is a sample repository.
